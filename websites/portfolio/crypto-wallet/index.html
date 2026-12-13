@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Victor Gomes Alencar 82746 -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Victor Gomes Alencar 82746 | Snazzy Crypto Wallet</title>
+
+    <meta name="description" content="Send, receive and exchange 100+ cryptocurrencies with ease using Snazzy Crypto Wallet.">
+
+    <!-- Preload hero image -->
+    <link rel="preload"
+          href="assets/img/crypto-wallet-hero-image.jpg"
+          as="image">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style type="text/tailwindcss">
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Outfit', sans-serif;
+            color: #ffffff;
+            background-color: #1e3448;
+        }
+
+        /* =========================
+           SECTION 1: HERO BLOCK
+        ========================= */
+
+        .hero {
+            min-height: 43vw;
+            padding: 80px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+
+            background-image:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.30),
+                    rgba(0, 0, 0, 0.30)
+                ),
+                url('assets/img/crypto-wallet-hero-image.jpg');
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 5.4vw, 80px);
+            font-weight: 600;
+            line-height: 1.15;
+            letter-spacing: -0.035em;
+            margin-bottom: 16px;
+        }
+
+        .hero h2 {
+            font-size: clamp(21px, 2.8vw, 42px);
+            font-weight: 400;
+            line-height: 1.3;
+            letter-spacing: -0.025em;
+        }
+
+        /* =========================
+           SECTION 2: OUR MISSION
+        ========================= */
+
+        .mission {
+            background-color: #2b445d;
+            padding: 3.8vw 24px 6.5vw;
+            text-align: center;
+        }
+
+        .mission-content {
+            max-width: 60%;
+            margin: 0 auto;
+        }
+
+        .mission-label {
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-size: clamp(14px, 1.4vw, 20px);
+            font-weight: 600;
+            margin-bottom: 3.8vw;
+        }
+
+        .mission h2 {
+            font-size: clamp(30px, 3.4vw, 50px);
+            font-weight: 500;
+            letter-spacing: -0.025em;
+            line-height: 1.2;
+            margin-bottom: 2.8vw;
+        }
+
+        .mission p {
+            font-size: clamp(16px, 1.65vw, 24px);
+            line-height: 1.6;
+            font-weight: 400;
+            margin-bottom: 14px;
+        }
+
+        .mission p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* =========================
+           TWO-COLUMN SECTIONS
+        ========================= */
+
+        .split-section {
+            background-color: #1e3448;
+            padding: 6vw 0;
+        }
+
+        .split-section.alternate {
+            background-color: #2b445d;
+            padding: 5vw 0;
+        }
+
+        .split-grid {
+            width: 79%;
+            max-width: 1356px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            align-items: center;
+            gap: 8vw;
+        }
+
+        .split-text h2 {
+            font-size: clamp(28px, 3.1vw, 46px);
+            font-weight: 400;
+            letter-spacing: -0.025em;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .split-text p {
+            font-size: clamp(16px, 1.6vw, 23px);
+            font-weight: 400;
+            line-height: 1.5;
+            margin-bottom: 14px;
+        }
+
+        .split-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        .split-text ul {
+            list-style-type: disc;
+            padding-left: 24px;
+            margin-top: 12px;
+            font-size: clamp(16px, 1.6vw, 23px);
+            line-height: 1.5;
+        }
+
+        .split-text li {
+            padding-left: 2px;
+            margin-bottom: 6px;
+        }
+
+        .split-media img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* =========================
+           SECTION 5: YOUTUBE VIDEO
+        ========================= */
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+        }
+
+        .video-container iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* =========================
+           SECTION 6: FEATURES
+        ========================= */
+
+        .features {
+            background-color: #2b445d;
+            padding: 3.5vw 0 3.5vw;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: clamp(32px, 4vw, 60px);
+            font-weight: 600;
+            letter-spacing: -0.035em;
+            line-height: 1.2;
+            margin-bottom: 7vw;
+        }
+
+        .features-grid {
+            width: 82%;
+            max-width: 1356px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 6vw;
+        }
+
+        .feature-icon {
+            display: block;
+            color: #c9e2f9;
+            font-size: clamp(70px, 9vw, 130px);
+            line-height: 1;
+            margin-bottom: 24px;
+        }
+
+        .feature h3 {
+            font-size: clamp(19px, 1.9vw, 28px);
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .feature p {
+            font-size: clamp(15px, 1.5vw, 22px);
+            font-weight: 400;
+            line-height: 1.5;
+        }
+
+        /* =========================
+           RESPONSIVE LAYOUT
+        ========================= */
+
+        @media (max-width: 767px) {
+
+            .hero {
+                min-height: 420px;
+                padding: 60px 20px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero h2 {
+                font-size: 23px;
+            }
+
+            .mission {
+                padding: 45px 24px;
+            }
+
+            .mission-content {
+                max-width: 100%;
+            }
+
+            .mission-label {
+                margin-bottom: 30px;
+            }
+
+            .mission h2 {
+                margin-bottom: 24px;
+            }
+
+            .mission p {
+                font-size: 18px;
+            }
+
+            .split-section,
+            .split-section.alternate {
+                padding: 45px 24px;
+            }
+
+            .split-grid {
+                width: 100%;
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .split-text h2 {
+                font-size: 30px;
+            }
+
+            .split-text p,
+            .split-text ul {
+                font-size: 18px;
+            }
+
+            .split-media {
+                order: -1;
+            }
+
+            .features {
+                padding: 45px 24px;
+            }
+
+            .features h2 {
+                margin-bottom: 45px;
+            }
+
+            .features-grid {
+                width: 100%;
+                grid-template-columns: 1fr;
+                gap: 45px;
+            }
+
+            .feature {
+                max-width: 350px;
+                margin: 0 auto;
+            }
+
+            .feature-icon {
+                font-size: 85px;
+            }
+
+            .feature h3 {
+                font-size: 23px;
+            }
+
+            .feature p {
+                font-size: 18px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- SECTION 1: HERO BLOCK -->
+
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <h1>Snazzy Crypto Wallet</h1>
+
+            <h2>Send, receive &amp; exchange 100+ cryptocurrencies with ease.</h2>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- SECTION 2: OUR MISSION -->
+
+        <section class="mission">
+
+            <div class="mission-content">
+
+                <div class="mission-label">Our Mission</div>
+
+                <h2>Crypto with Confidence</h2>
+
+                <p>Snazzy provides investors, from beginners to experts, with a comprehensive crypto trading experience, on a powerful yet user-friendly platform.</p>
+
+                <p>Join thousands of others who have already discovered smarter investing in multiple types of digital assets.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 3: BROWSER-BASED WALLET -->
+
+        <section class="split-section">
+
+            <div class="split-grid">
+
+                <div class="split-text">
+
+                    <h2>Browser-based wallet</h2>
+
+                    <p>Snazzy Wallet is a super-secure crypto wallet built directly into the browser. No extensions, no extra steps. That means less vulnerability to faked versions of an app, phishing, and theft.</p>
+
+                    <p>Your crypto currency trades can easily be transferred to your Snazzy wallet at any time, for seamless usability of your digital assets.</p>
+
+                    <ul>
+
+                        <li>Supports more 100+ cryptocurrency assets</li>
+
+                        <li>Multi-signature and 2-factor authentication support</li>
+
+                        <li>Backed by a reputable exchange that is able to recoup lost or stolen assets</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="split-media">
+
+                    <img src="assets/img/wallet.jpg"
+                         alt="Snazzy cryptocurrency wallet interface"
+                         loading="lazy"
+                         decoding="async">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 4: SOCIAL TRADING PLATFORM -->
+
+        <section class="split-section alternate">
+
+            <div class="split-grid">
+
+                <div class="split-media">
+
+                    <img src="assets/img/copy_trader.png"
+                         alt="Snazzy social trading platform"
+                         loading="lazy"
+                         decoding="async">
+
+                </div>
+
+                <div class="split-text">
+
+                    <h2>Social trading platform</h2>
+
+                    <p>Invest better, together, with our fast-growing social platform. Benefit by sharing strategies with thousands of users around the world.</p>
+
+                    <p>Let our social trading platform introduce you to an online financial community which has already discovered smarter investing by automatically copying the leading traders in the market.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 5: SNAZZY ACADEMY -->
+
+        <section class="split-section">
+
+            <div class="split-grid">
+
+                <div class="split-text">
+
+                    <h2>Snazzy Academy</h2>
+
+                    <p>At our online education centre you will find all the resources you need to learn how to be successful in crypto trading and investing.</p>
+
+                    <p>What is cryptocurrency? How does it work? What is cryptocurrency mining? And why is increasingly cryptocurrency popular?</p>
+
+                    <p>All your questions answered.</p>
+
+                </div>
+
+                <div class="split-media">
+
+                    <div class="video-container">
+
+                        <iframe
+                            src="https://www.youtube.com/embed/K8qYdD1sC7w"
+                            title="Crypto.com Review (2021): Full Beginners Guide"
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 6: TRADE WITH PEACE OF MIND -->
+
+        <section class="features">
+
+            <h2>Trade with peace of mind</h2>
+
+            <div class="features-grid">
+
+                <!-- Secure Storage -->
+
+                <article class="feature">
+
+                    <i class="fa-solid fa-database feature-icon"
+                       aria-hidden="true"></i>
+
+                    <h3>Secure Storage</h3>
+
+                    <p>We store the vast majority of the digital assets in secure offline storage.</p>
+
+                </article>
+
+
+                <!-- Protected by insurance -->
+
+                <article class="feature">
+
+                    <i class="fa-solid fa-user-lock feature-icon"
+                       aria-hidden="true"></i>
+
+                    <h3>Protected by insurance</h3>
+
+                    <p>All USD cash balances are covered up to a maximum of $250,000.</p>
+
+                </article>
+
+
+                <!-- Multi-currency -->
+
+                <article class="feature">
+
+                    <i class="fa-brands fa-bitcoin feature-icon"
+                       aria-hidden="true"></i>
+
+                    <h3>Multi-currency</h3>
+
+                    <p>We support a variety of the most popular digital currencies.</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
